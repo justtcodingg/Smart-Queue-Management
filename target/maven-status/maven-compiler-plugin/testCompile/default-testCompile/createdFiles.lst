@@ -1,0 +1,4 @@
+com\smartqueue\CustomerTest.class
+com\smartqueue\AdminTest.class
+com\smartqueue\QueueTest.class
+com\smartqueue\ServiceProviderTest.class

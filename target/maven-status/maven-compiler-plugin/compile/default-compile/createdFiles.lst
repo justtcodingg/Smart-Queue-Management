@@ -1,0 +1,8 @@
+com\smartqueue\QueueManagementSystem.class
+com\smartqueue\Queue.class
+com\smartqueue\User.class
+com\smartqueue\Admin.class
+com\smartqueue\QueueEntry.class
+com\smartqueue\Customer.class
+com\smartqueue\Time.class
+com\smartqueue\ServiceProvider.class
